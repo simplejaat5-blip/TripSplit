@@ -1,0 +1,3 @@
+-- Intentionally empty.
+-- The pre-filled "Rajasthan Road Trip" demo is created from inside the app
+-- (Home -> "Load demo trip") using the same RPCs as normal use, so it works for any visitor.
