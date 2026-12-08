@@ -3,7 +3,7 @@
 Collaborative group trip planner: multi-stop routes, shared expenses with late-joiner rules, live balances and a minimised end-of-trip settlement.
 Built for the GDG IIT Patna × Hack2Skill "TripSplit" problem statement.
 
-**Live demo:** _add your Vercel URL here_ · **Repo:** _add your GitHub URL here_
+**Live demo:** _add your Vercel URL here_ · **Repo:** https://github.com/simplejaat5-blip/TripSplit
 
 ## Screenshots
 | Home | Overview | Route |
